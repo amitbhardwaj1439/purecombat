@@ -43,130 +43,165 @@
   ],
   "headlines": [
     {
-      "title": "“I think it’s bullsh*t” - Carlos Prates cannot understand why Islam Makhachev turned down fight",
-      "source": "Sportskeeda",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM1BqSXc2VE16QUduQlZYLTBNdmsxVXh0djhOSEVyZDdFOWd3ZGNrRWdDMWU2YmNCWkdIV2llRVlDRkdvRmZEck16SktkU3o3WDVCRG1kd1k3Nk5uSmJzcjg1TGpaUkdqS1F3REZGRXdZOTJQVmkyMEtBb3lTM0hrTXFPUlNaU2g0UFd1OHh4ODE5bzJlekFDd0hnZHY2cFNPQUtRQXB0ZTNwZlpYOExMaHBjN1NIZ28xM1NhWg?oc=5",
-      "sport": "MMA",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "December 5, 2026: Fight Night: Israel Adesanya vs Sharabutdin Magomedov MMA Prediction Market",
-      "source": "Robinhood",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcHFNeFdFQVdWMkhkRWhtakM1ZXFLODdKR2psVjdxaEYxQVYzcnQ4STVpOWw2bDJzbWxadEVJM1J6X3dlNDhZMVBlTzBSQmpGTmlVelBHU1VpRXhhTFI2cklMd0hIR3RMWFY0MEtuQm9KS29pa05ETzRCZ1paYzFQRkxQeXBFNEhkZ01NRHNuTWtMMFhfQTh1UWpJbnJIN0VyMmZZRmNyaHJKUXA0dFJQb3lqUVY2ckhDX2hGNS1oX0o?oc=5",
-      "sport": "MMA",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "“Forget Carlos Ulberg”: Ex-UFC champion urges Navajo Stirling to put UFC title ambitions first",
+      "title": "Mariya Agapova On Recovering From Her Injuries After UFC Run",
       "source": "MMA Sucka",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTEVhdUhiSzFNQUFiYTJDa2J4SmNhRXkzd0lxcm5QU1k3OGpUd3JhYzktWnlVZ2o0aHpUNk1QdkV0MGlQNVVSbFFYZHJoTTNzOS1yZjY4N1g1bWFnZ3FHVXRMcko1UzNvSTRKT3JUcG9KdGdFS1U0R0cxZDdUOVliRGx3cXBLNnJ1YVRucDNvRURmVThnT2FqMjdMaEZXd2hhMEo2VkRCaUlnbHJtdzhRSE03TmFUbHVpR0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUW5qV0VwVFlhSFdxazI4Y25uUUdtM3dGczFlaVNRc0hPSmxubTNJTno0NWp3UnlBU3NCNkVOVGFiWjhyOVpSTGJ2Ym1qMjdBUVZUNjR6VWZCQ2xwNUtIVEZncHZyQ0ZIczVXU3JpdVZCV3JUaGxSa19jYmpZZVdWVEp4YmJaQzNIWjZaOTBQM1VuU2NZX2NhcDdWX18?oc=5",
       "sport": "MMA",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "MMA legend Mirko ‘Cro Cop’ returning to cage at age 52",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDgtVHppaXdibnVBQTc2ZlZ0c0FkTWNrVGg0OHpWci0ta1lDOWlpeGxBLW1Zc3BENmctSUxYbUQtR0hTYkFWOXdub3pQQ0hvOTkwdEZOT2kzZHAxd09FU1p0YjNLTk8zczlLVFdJbDBNT245XzJZVERiWUlVNS1KLXJSTQ?oc=5",
+      "sport": "MMA",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "UFC GOAT performs U-turn on defending Ciryl Gane against fan criticism after watching former opponent",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JT2JHbVcxeUlfNkNqZ0dvakI3OTZzbThsVWxDaDd4LWYzZThWMUhlamN5c0NvMTBIazBZaHVzZ2tOMXBENW9CMVQ1UmVMbndyRTZVQ1J4TkRsQUdZX1FUNnNYR1ZadVRxZWNjT3BFd1p2TXRBSlNIQllSS0w?oc=5",
+      "sport": "MMA",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "'Cro Cop' Mirko Filipovic Returns from Retirement for 1st MMA Fight Since Suffering Stroke",
+      "source": "Bleacher Report",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkdab1A2OTFTdDNLNHhuQjl0VzRmQ3dqZ3lJMWpCUHV1c2N0dDZhZTlMMnFxSE9OQWZ4WFRxVHdQcEg3SHUwaGd1ekV6STZLZ1ktNjhWNkpHWnlDN1FIdTBrS3l0TnV1bzMyX1RxRExjUGN3QmFVejlVdl9ZYTZEY0VRSjRSNTZBaUZpMFJrSmpPdHpPdTItMVEzMS1XUXdDTVBIOWlGZGhIZ3pkUzhaUG5mOXROd1NGTHc?oc=5",
+      "sport": "MMA",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Fighters On The Rise | UFC Saudi Arabia",
+      "source": "UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObm9vUzZpNkV1OFRjWHRaei1USUNJdTl6emVoLXNrNjMwQ1N0SEs0bGVKVnNDMEVFQTd3YUx2TWVzbkUxQnVDRW0wZ01XekJiS0ZzcmQxXzdJbVBaZUVWVkl5S3ZMS3VFdW9BVV9oUnd1Q2hxRnA3S3RNdWZZelZIbVJ6ZDJRQlpvVFlUNg?oc=5",
+      "sport": "MMA",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "MMA icon and former UFC star Mirko Cro Cop set to return aged 52 for first fight in eight years",
+      "source": "talkSPORT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczRvMnZFWU5vckQwQmZxM0xXVElTbExPZFl6bnd6TEh3WU5GV3dhLVpKMG4xU1UydWdLcHlpUlUzN2RCRnJwQTZ1U1V5eExUOHFsQ1NxcDZoQWFLMUIyZGdURWhjMHFYTTNBbjNEZTNvVUtReG1fbThCaUJXaFZuUVV3TQ?oc=5",
+      "sport": "MMA",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Tyson Fury Will Never Fight Dubois Or Hrgovic",
+      "source": "Boxing News 24",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3ZlTXI5YkZNbFpBQ05ZQmgweGFUVnZHTDZISE1FbGtudE5pUjVFS0JaUEl0OVpvWXJGNjRKUTBmU1JOZjE1dXM5Vy1oLVA5QVp0SlFaa1FQZ041NmRacW9QMWhvckFETTl0M2hGZzlnOGd6eTEyMmM4cU5rRjZQU2lQWXFiM1Z3TERv?oc=5",
+      "sport": "Boxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Zuffa Boxing 14 Results + Scorecards",
+      "source": "UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUo2b3dpMWpIUHFmdVdoQ1d6bS1DcjF3TkJucWVDZ09Jd0txY2g1TUViTXdKdDNNeTFhVEtacmVJWjh5U3NGZUxfd1hFWktvZzRfT3o2Q0VvcjdpaXNobV9jWjFtTWlIRUJuMGFxR2VPZVhWT0EtSUo4RXowbV9LMGZFTnYtTGxm?oc=5",
+      "sport": "Boxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Boxing board clears Fury for Joshua fight",
+      "source": "Khmer Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2g2d0FOX1g1eGU0SW4xeTQ3YXN5bTFLSUt5eVNuY3ZuWi1kUVpPa3lSbUVrazBsWW1FWUZ6d3ZLQXhUQ0k2RENmU2xIUzZrM2toalZ1bVhYQldPcmQwU1ZTd2tiRFBYMENXdFhiRUNoUWdrbjE3Z2FROHl6ZlJVYUtvS2dmamIw?oc=5",
+      "sport": "Boxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Boxing News: DAZN Secures UK And Ireland Rights For Adam Azim Vs Gabriel Gollaz Valenzuela » December 1, 2026",
+      "source": "FightNews",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjFDMi1hYzhUM0ViemNId1A2czlRRVU2VVZmNjc4Q1hvVjZ5cXJNa0Z6Z1lTcTZlSnVIMTFCaEZ6bDByalJsTWZjTUR3UGhHMHNlblNEaWlCVzhPVHJFQU83RUV4YUtfcjJ2QlR6UGVPYlR4RmpMWWZEMVNhUHN0Q0hVUHo2M1doOUpTR2xWWmZHcXE2OWs1NlhnR2RSbEhjQ21ramM0M3NvZw?oc=5",
+      "sport": "Boxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Belle Isle Grandma Cheryl in white collar boxing bout",
+      "source": "South Leeds Life",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnBteHI2a2VNeWpxT2FqN0ttT1BzLU1uR3RWWjV4ZmFxeXRqVVZ2NVQ5QzNudUNSdnFQUWluc3pwNVYtTmxpYzFrVm1OeGZWX01nWnRUNXZfX0RUWGpyWXFVNEVZbmE5TlptcFB5aWxZTDE0Ql9VcU9CNGFGVkwtazAtc3FSNWwt?oc=5",
+      "sport": "Boxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Manny Pacquiao, 47, signs bumper multi-year deal with major fights lined up",
+      "source": "talkSPORT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzRzSWxERVI2WGp3TnhCeDNsUGdqamJ4ck9fdWVDQzluenVoWDB4Ym9MenYyTXFWblcyQk1NRVNvdlhwVktIaEw3R2Vfb2RyZnduWkM1dmtwQVdkZ3VIM1g4MVkyVF8zdWNrbWp3eDhHUDNUeGsyTElCOGYwWk1lRjVVT043NG5YYVpTUQ?oc=5",
+      "sport": "Boxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Gingsanglek Faces Petmuangsri In The Inner Circle 41 Muay Thai Co-Main Event",
+      "source": "MiddleEasy",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zNkNBWjFUbzZqQU5xRlpkRUsxcFNtcTNnS1hWV3RQMTFwME5EX1pZUXdYdGJZTUpTU3U2Q0tnZUFxeEhxQW1jSkRlSDJoZTFZa0hOVTR0NmdzT3dqUGhNMHdpbWpZYnpPWnBNc0R4VWRfektPN3gwMTU5bWZEQQ?oc=5",
+      "sport": "Muay Thai",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "In Photos: Aliff Sor Dechapan Sharpens Weapons For ONE World Title Unification Bout Against Prajanchai",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWlBaWMwc1JjbGpfTjAyR0RHX211eDExQUZpamNkb0ROVm1sQUpFcF9YQkxXb1dJR2xicUQxQ0MxNE4tY3FvdVQtRG01RmdCVTVYTHg5QXJtSklXcFV6SnhEb1hTMVlMQUZjNE5GLWtfUVVzZi1wdzNubW1SMmZrdzNscUdtai0tcC0xOFFyQmM?oc=5",
+      "sport": "Muay Thai",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Badass of the Day: Muay Thai Fighter To the Rescue",
+      "source": "Boston's ROCK 92.9",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDV6UUJJaTIyano3bzVPdllNeTNVVjJ4bVNDYlJoaTljUV9WNHJmYlFNYmI2TDFfdHh6STdCSTk0WGFyWDRKRjA5VHlzVVFiQXBvc0pYQUpKdml0d1RYeGhGZzFFWUFGNE14RG42SHROYUM1cGpVaElDLUNybmJ6c2J1WUlIS3BmTXBnUHNDTQ?oc=5",
+      "sport": "Muay Thai",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Everything You Need To Know About Japanese Muay Thai Star Ryuya Okuwaki Ahead Of ONE SAMURAI 6",
+      "source": "ONE Championship",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQlFudnVicGN0dWJvV3Z4UVJzSEhFM2xKTWRJakFXSFlnYXhSQnRDLXExTHFuTVFVWWl3aDdzWHp4M2N0N3A5ZXhUQXlIcUx2YmhTOC1CTXhqQ0c3Y1UwVnVpN2h0VElHTEVsT0Rzek9JcUp5aW9EYndjMWtGUlpvU0pTblJ5MnQ3ZU1Ia1Jxck82clc3TlZUTDFURG5sTW5wQkExaVJSWXBGbFRnYWpUYVAzMDloRFhKVnpYRWhQTjN5OUtC?oc=5",
+      "sport": "Muay Thai",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Muay Thai King arrives in The King of Fighters AFK with event until December 10",
+      "source": "Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVElQVTlMWU5aYTlRc3hoLTdwMEVEbTVQVFFfMU1lSFdKU3lvTFN3Z3JWRDNUZUwxbGszaDRvQXVST0o0NGFMMjJvUjNHcjk0dkJzZVJINm9rZTNMQkpzRTFBRWRBV0tSN0VVSy1WalJEZENfQTRldzhRbVdpcmQ4ZlFvaUlOTFVXVTRaVFJxdm9RM0p5Nk9wc0JJV2NkVFhhYnJIYVJoTm14Rm5tak42b3F3?oc=5",
+      "sport": "Muay Thai",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Yodwicha Stops Amir Yousefi in RWS Muay Thai Return in Bangkok",
+      "source": "FightBook MMA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGhycDduMFNFWjZzdm1rYWNSUXMwdXFoMDdNdnBXSkVMVGxYenJxTVlnRkFKRzhNRjBKMmVTSkZtUVl6Mmg4VWpJUTdPeGJTM1U1Nk9TdzVfRUQ0alpRVUNVM2pwVHQ3UVBYVkdja2oyY3VVYThxQWFjcEo1eVZ1RTZDemQtaklKaVBrOGM0M2UwaHRp?oc=5",
+      "sport": "Muay Thai",
       "date": "2026-11-30"
     },
     {
-      "title": "UFC Star Alex Pereira Channels His Inner Cristiano Ronaldo",
+      "title": "Wajima Vs. Siasarani: 4 Keys To Victory In Featherweight Kickboxing Main Event At ONE SAMURAI 6",
+      "source": "ONE Championship",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1JpSUg2azRKbkNhdFNKTEtrMnpTSHhwekdTZmlyTFlLMlRQSmo5VGdJdEVKbXNzNFpSZGZSVTJGWHE3UE1yQlRoS3UtVUlwNnU4dnRRbkk3SEthQkRLTl9BaUxMbENuQVhOa1ZwMmdHVHF5RTRCY3NIMllOLWNFOFRXSWN3UEl6WGd4SHVkYWlXUUJvWkRyU0F1SFpWSGlTOFI0REN4VjhZUW1tNVNEc0psT09jZDJDeWRjUnl1NU1JN1k?oc=5",
+      "sport": "Kickboxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Knutsford sisters bring home medals from world kickboxing championships",
+      "source": "Knutsford Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkVRVWYyWnFGNmEwbVM0TVV3OWpXY0FQc3ZBUF9ieURuQkh1aHJXTzJ5d0ZMaU5wLXRDcTE3Z0hRTzBMcFVJR1RwVHZ2V1U4YmxndzgwajFWUWFmbEVpbzZ3TkdRcDExQnRtOU9pNU12VXRMdU16RURkNWp6V3FaSl9FUHFNYnM0T0FPSks5ZkgzdjktSzZZZlUyeG13dE5VM1RZMko3aTlKdw?oc=5",
+      "sport": "Kickboxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Why Did Navajo Stirling Switch to City Kickboxing?",
       "source": "MMA Sucka",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2NGb2Q2aDJMMDVadTdMTE5IMVJIVHd3SGs3RHlJV2xiZVhxNXdJRkVIQ2oyWEZsUk5EY3RzVmR5N2l1bEtoWjFjMzk1N0JZY0NPZllWc0RFZUFHWEdiTXh1Q0VEaXdvakZEMjBRSWhTUUctUzNjWFhjUE5rYnhfUWtiYjVZeFVOdVJqaHZPZ3ltdmtEZ1FYZ1FJdl90SjMxMjdDeENNV3g3b1hpUUhGellWWGxiajQ?oc=5",
-      "sport": "MMA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNkR0WGJSd0lsNlFYZ0xLMFlOLXJ2NE1fX3hBWXd3Mmtxbzhwck1jbG5LdjlYWGVESnBJWGxFT2F5azlIYVdwSEpfdWs5czlDeFA1WE4tMEpwSWdjRkJmRFgxLW9Ga2dOR0dSQnJ6RFBVUVRCWkVKTjEzVHRUaUswVFc4N1dSOERybFF4bHc3WUZXa200SVplTlpnWU04QW5kLW5WUnhVdmMycWhkRk52RFF2VElLN1ZHODQwTA?oc=5",
+      "sport": "Kickboxing",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Glam world kickboxing champion found unconscious with 50 fractures in meadow",
+      "source": "Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZkFzQ1dpN3VtVTlRWGVoRU42RlBfUTB4STN1Wmp4TGVhNjBIS3pvQVB4bUJ6S2R5RVBJb1hTOUx6Y0FpcGpOdGZmdGFVUkhwOXRha25sZ1U4NERNV0ZuOEdIX1MzS256WkFfdERpNVRPcWlfelFBeW5BNmUyOEM4eHYzYXBMUmVPdUNCNDhxSHhvaFpr?oc=5",
+      "sport": "Kickboxing",
       "date": "2026-11-30"
     },
     {
-      "title": "MMA Freak Women’s Rankings November 2026",
-      "source": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MUV9wZkNKemtlLWtBdFFJcTlZWV9yRmJNaUNRUExUa19pLWJUdlpGLUlMNjh3QjFvWjZN?oc=5",
-      "sport": "MMA",
+      "title": "GLORY RIVALS 6 Full Results",
+      "source": "Beyond Kickboxing",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lX0c2X1AtOVh4TGNTcUs5d1RXdDVCNldJRldqc05OU3FPYndTVzEzRFhfb0ZlMkV1elozNGVHWkJCNDYyaHRTdDNLUk5tb2dYc1RUUU9TMHVock9kQnJBQw?oc=5",
+      "sport": "Kickboxing",
       "date": "2026-11-30"
-    },
-    {
-      "title": "Charles Oliveira Positions Himself in LW Title Situation and Names Two Likely Opponents After UFC 335",
-      "source": "شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rcUxFLUt5UXJRQjRCTXpWMEVwQnhobV9JZDRHTzdoUEpSRzRvVnp4dVJCS1hxbTBRQWR4bGpUMmV3UG5iRXY2RHIxVDM4ZXpkS0s4?oc=5",
-      "sport": "MMA",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Today in Chicago History: Floyd Patterson becomes youngest heavyweight champ with KO at Chicago Stadium",
-      "source": "Chicago Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LcjFFMmRpdEJscmwyU25seGhpY2g4bDF6cWNoaEliZlAtVVdvN3hxOHByTVRnaVBmV2lpcGI5Y3NyUFBIcG4zdm5Ia3QyTDZndVBidTZrdDJPWFdDSzFkSl9hQnBCcnhKckxxSHlXS0s2VDdnSHRLNkR3?oc=5",
-      "sport": "Boxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Dube flabbergasted by Johnson’s execution in winning KZN boxing title",
-      "source": "Sowetan",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhxOUEyOGY2c2tlTFpCWkVZc3hvSVZNNUlzc2p3QUd6WUFMX2NuWWViel9fV0FoUm9ZbHlSbjRYcUFzRlRISGNEMUZ5OEU4UmRBbkxqTjZQUEJLNUFFdkVHd0tEUnZsZzhZclphSm1fSmVDcE1sMlU5dVBhUTZES1JMdzE5RkVYaWxHYmlKQjBjY1htdWV2R2hHSkdRYkctT1ZYRUhOeENyMnR1WGUtaUpn?oc=5",
-      "sport": "Boxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Harborough Teenager is National Boxing Champion!",
-      "source": "HFM – Local Radio For Market Harborough",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZzV0a2NHaDNpRjhwWmdFWGtsLTExaU1Uc3k2N09fWWtLMV9lRndNLTIydmZkQUlUZ1pzb2pMUFYwQXZTZ2huWUp4N2hYcUoya19CTFBNV3F2M21KUGhMYTJBYzNTMk1EZ2tsREl6enZwNktYMndGY0pCcm5neG1IVmw3NFFJNVgxLUpr?oc=5",
-      "sport": "Boxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Full fight card revealed for Tyson Fury vs. Anthony Joshua",
-      "source": "The Mac Life",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTducC05N1pET1JjM0NlWS1OemgtRGdvX1AwQl9CMjVGeE9wUEFQQ19kQl92SWJHdnlVU0szSmJsdUxmdjY3VjlNeHktdjZ4R3U4d1EtSWlKa1NFcnhCZzNkQlY2UXVncmQwcjBiSVdCS3ZjUTdVSFpXb3EtYkNXTFk4WFBKUFltNkkyalh2NlRpZDV3UkVWc3RzQlI?oc=5",
-      "sport": "Boxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Minakshi Hooda, Rishi Singh and Jugnoo win bronze at World Boxing Cup Finals",
-      "source": "Indian Sports Home",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeHlxM2E2TFhraUZEQXExeFRrNzUwbmloSHVDU0VOSVYzOUNkRTBjQnZIdFBBZFpVb1NmY2lSaWw1elJQWnBHR2p3U0FDMDJSOUdaOVg0dXMzMWJWM2taZlFhX0tMb0RsWWRibVRFSzFBaXFST1pBSkRnbTJvZEFRa004V3h1RWJPanlqbjZBbFJ5Zjh0UkHSAZsBQVVfeXFMTVRQUTRsR214eDN0M01qbVdtc0NjT2ozeWl0dnNXNFNJU1ZQVDBVWUM5aWNmeHlJUHI5V1NpSXRFXy1SV2JDYWVGcjFKektnOFh6NUgzTkZKb28wNmFSN3UyczhzTTBsdlZ2Q2pnODRKQk9TLTRVNklxWTVGeHIxckh4bVJSaGF2aHhxQndnSUNYa3ViUkFKc3hFZ0k?oc=5",
-      "sport": "Boxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Fermanagh boxer Crowley claims fourth Irish title",
-      "source": "The Fermanagh Herald",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVNSUUozYXFfanR0T2k3ZnBjMWJvS2ZaMzFaM3ZES3pnUGFoWjJ3NE5rRFBnR2hmbGFTSmZIZkNzU3kzNXJFQkg1T1k4ME9mTzREcGp3Sk03dFdhdnpSQURqQW9iV1NNWUw3Z0dOdG1fREdlSlZDWmxvUWtVS0FiMkttTlZQSGdkV3ZXbElWSQ?oc=5",
-      "sport": "Boxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Muay Thai fighter hailed hero after Sydney road rage attack",
-      "source": "7NEWS",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWFqNk1vN2hIVTFUSlo3NFdoWV9jT0o1OGZXUllMRHBDQ25FU0lCbnpxZEkwMDN3WjJYSTJuR3JBb3N0SUc3WmhiZEdMSTU5Tm1uZWVsd3dDQnc1ZnotckRzLXNvX1FrMVJyMGZuVFRtM0V6MEFPYXdTbFo5d1AzNU50V25aMjJyMmJRZEJOMWZPZUJKWEVOdmpTMVJ5SklBaVdTU3ZtUGpMR0tv?oc=5",
-      "sport": "Muay Thai",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "'Give me a title fight': Israeli Muay Thai fighter Ruach Hashem Gordon wins in Lithuania",
-      "source": "Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NdWZHZ2FNaGE1TG5VQlZLVGtDa1NDOGJfRldaaFZRdDZ4QUNvRWVnU2ExdzZGRHZQRFFNOW00bElmT2JoTUo0bld2ams3eE4tWVRpaWRvbGRfZ0JxTDB0MA?oc=5",
-      "sport": "Muay Thai",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Rajadamnern 2026 Catchweight & Female Bantamweight Title - Full Match | RWS Muay Thai 2026",
-      "source": "Vidio",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbmZiSDlKbzlEQXAtSExKb0xUYTQwMWgwZmRnSXFZWGNYRGVqZDRITmhKYkc5S3BNMTZSNER1YkxRTXh5ZUVWV09GWDVyS2RjZ3ZBMlNYWDZpcDVsSHo0MjZOaG1ySktuRVIzbEdaOHFNZC1DSVFjTkJnbGYzcnBkMUE5bmhzOTVvdnNMM2t6RzJmb3gtV1lyR3hZdVlMSExwcVN0Y05jLXdLTUJkekJMVEh1S0xvY2N1djI4Qw?oc=5",
-      "sport": "Muay Thai",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Preview of Muay Thai Fights at Hard Rock Casino",
-      "source": "FOX40",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObTdFbGhWeVBRckFZZ2FDNE5Dc2ltVFA0NFNpNTEyRWZEcXhrQU9TQlNnUFBSMVpFeUJkQzFEN2t4MEtGX1J4OF9lZlhvcXRMWnRfYTcwNGlaVzFsb2tuWVRmMFF1XzBRVlZiclFzSS1GQ3FwX2p0M3JrME94UFl2MWExQlh1bDJ5?oc=5",
-      "sport": "Muay Thai",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "UAE Muay Thai Cup round 1 concludes in Abu Dhabi",
-      "source": "www.wam.ae",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1UxanJYdW5rREdBdmFpWkhrVXVlSFJBZTNvSF9OSUNXeHZrU05NWmoxMW9sNG1fd1dpMUVZZU5lcDc3QUZhZkUtR0dUcnRyVDRQWUZYckR5QWo4cVVNa3NxalRKTFpsYW9XaVFza1F3LXhPUXZhMWVoeDJ2TUN1Wm1LQUx5Q3BG?oc=5",
-      "sport": "Muay Thai",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Who Was Prabhjot Singh Mann? California-Based Muay Thai Fighter Passes Away After Suffering Head Injury During",
-      "source": "Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX0xVZ0hVekx0X2JLSFFkd3RlYjZ0WkpwRFZFaGZXREZOLU93bmtsNzlYMUdyZVVuLTl5SHFHZjRkWkF0V3N6RmljMjl0eFY0cE1fZ3FrSmtLQUppZ3BKem5wUGFZcnJlcDU4WlZBNmJmNFVyTnNqa3d2XzVhYUJCbFF3WHhtTGhzVDFwdW1BRUFiYUprX3FGM2YxSmF4TXFXN0RnaF9FWFh3Z0JqUzBhQXR5NURPaF96OFA4Z0E2NGZ0SGlIbnh1bVpNTFA4S3UzeWNFQWtLN1hqODJJeXVFRjBRV19tX2QtZm9JckhpTWFMd3BnMm4zYTlBcG7SAYICQVVfeXFMTndHSEJpSnp2WXZFTEljRTBiM0k1cmw0b0VEOHI4QWphYnlkNmlZMFU5cXBYbXY3dlZ3WHZ1T1FYZlFVaDg3VlJvOXBZcUFwOEZybEt6Q1NpVm1IYlU4T0tETVNndjBmbUhrRXp4WTlXTlR2UzVkUVVxTGVYMkM4THlwWXNUdEpWUWpSajRHaEJvUkFGQUZNMTExdU5udXdBUlNjZW9sYnFMM2k4UEJ0QnhLNkQ1V1JMLUFLaXM2Ny1JdW14c1VCeVY0VU9MemlUa0Q1YWEzczVXLTNDb2dDck9vSHVEa2lreG4xc3JCY28yU042UE90UmFGSDEyQjc0cl9n?oc=5",
-      "sport": "Muay Thai",
-      "date": "2026-11-24"
     },
     {
       "title": "Team Noel celebrates 30 years of history, success and dedication to kickboxing",
@@ -176,82 +211,47 @@
       "date": "2026-11-30"
     },
     {
-      "title": "Navajo Stirling Reveals Why He Left a Trusted Gym for City Kickboxing Despite UFC Title Shot Restriction",
-      "source": "شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qc2NYNm5Ic0xmRWlITmVhQ3BON252TmRudnFYTUwtbGlSSV9JZkMwMktkSG44YVlOSDM1Xy1wcV81NFRSMWloVmo0MUZNQjd4U184?oc=5",
-      "sport": "Kickboxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "\"It's all figured out for me\" - Navajo Stirling explains why he switched gyms to join City Kickboxing",
-      "source": "Sportskeeda",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2dGc0ljYzJhYjRnUkJrY1VkY1NIRXJNd2VPTG9zT0ZmTDN1cGF0UlJFQ0NvQmt2Y05LWXdjZ3pzUENpTk14bjI0VHE5eWwxNGhMZmhfeTNoc0VFRTJNVjNBNmFuclFFVjBDamFKem5MeE9md1F3ZjZ1RDFOY2dSVjUwVGtodF9RUUlSUTQtU3liUXpJa0ZETl9zYmJJQzl3QmtBV2xNUXVxOEVWcGs1Vm1R?oc=5",
-      "sport": "Kickboxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Mohammad Siasarani Takes Noiri Lesson Into Hiromi Wajima Fight",
-      "source": "MiddleEasy",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmF4b0RzNXNfcy1uMFppTkRva2c1WER6cWdXOU52N21UbDFCbU1NcVJVUElnam9FcklyN01OYWdjZExtdnFEeXR2SG9ndEpCNWwyYXh3R2hNLUpMcTVJaHduN0NTWnNjMldKRXA1MTMwdkQ4S2w4SU8xeV96X3FpOW4wcUxFWHdTMUY1ajcwSmJMb3kyT2c?oc=5",
-      "sport": "Kickboxing",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Adesanya Ends First Camp Outside City Kickboxing",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUkF2bkZaUEd0WnZpN2hpckE3WkZKZkEyTnFJTEU0VEtLWk93LXBnbXJ6blpzeUF2UXFYQXNnNTRob1g2dDItam9PSzJYZW5FQkUyZlRNd0dndW5RYTlzaDlyVTNQbHViZktLWDFxLU94QkNic0xJT2NJcGdrSC1ZS3pPeHFJSVk2ckE0?oc=5",
-      "sport": "Kickboxing",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "\"I'm probably going to leave the gym\" - UFC legend says he would quit City Kickboxing if he were Navajo Stirling",
-      "source": "Sportskeeda",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX05lajVMVlRRSkpEdEFKeFRLZHJQaXQ1dFZjMlZiNHo3NkFTZVQ0dnZqRDhnZzZwM0NzN2tTRU5WZmNPR2FrN1hPRko0VjdURFc5UjRFbDU1MUNpMGFwYWZYY1JaT3NNQ1hfM09GLVFSd0s2VE1GZkdxUnIwVmRBWGU5bFoxbENlRHhIQU5ZYnpOTGgycVNoN1VlcEZRUkRtZFM0NmpiZlFLOGRrejRKcFUxRDhOU2VXR0E?oc=5",
-      "sport": "Kickboxing",
-      "date": "2026-11-29"
-    },
-    {
       "title": "International Boxer Sachin Siwach Promoted to Subedar in Indian Army’s Mahar Regiment",
       "source": "SSBCrack",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHo1MkREU3VjSzlYeWc3NE9ZU2xOSUdRTkpCVVF4UEpoV1N4OFhLYXoxZy1fSk1DRHBXY1BvQWlmMnh5bDlzTURzcUcyNHVkWnh0RTFvNG5haHVhYW1iUktIdkZKcjV1V3VjSUlPaU80SUFLaHQyN0V3WkZKcU5weWREUzdsRUFBcm5ZcWpCdmJVNFhxTnM5Y2EybkVoX1Y3ZklMWGxlejZLalRJV1hCNGxzS1hTWDhPNmltQVZBdw?oc=5",
       "sport": "India",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "title": "Tripura’s Dalaja Bardhan Wins Three Medals at All India Inter-School Kickboxing Championship",
-      "source": "Northeast Today",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGFiT082MDBweG1pdW5OVndfUnRwa1M4SS1pTGJtZWloUWdqTEFpLXotcFJ3cGxpU1lTZTlwc3k5RGZucUo4RU5NblBocklDVVBKaXoxemlRMjFQNjdQbkRFc2F2TjRuUlNCRy1JRDVMemhnSl93aUEyd0lFc2ZSVzZkR1hNZkJBX2wxaHNTbUdFSkVmT2YtRkpXVzlMb1NtNVRUMjNDNVpaX0NTb0NobjVzV1hZSE04WTg5RDR6Yl80eFVuWk8w?oc=5",
+      "title": "Four Indian women boxers advance to World Boxing Cup Finals title bouts",
+      "source": "Indian Sports Home",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWZ6RTBEUS1vUmhvRWVQM0dqNkRzVllPUVViSDV3d3BiUWRCTmtaNjhyaTJRSEdpUU9lRFF0eHRhWmhCbHpXUWctSW0xUmRnT2c5ZUN0TXd0THNSVERjelpNZ0ZyTm51dnpTUVJqei1XdVZFN0o5bVZ3cHFrNFFkaFZPRlJtY3B3VWtfZ0xxZmM1WFlLZDhJ0gGXAUFVX3lxTE1JZnpFMERRLW9SaG9FZVAzR2o2RHNWWU9RVWJINXd3cGJRZEJOa1o2OHJpMlFIR2lRT2VEUXR4dGFaaEJseldRZy1JbTFSZGdPZzllQ3RNd3RMc1JURGN6Wk1nRnJObnV2elNRUmp6LVd1VkU3SjltVndwcWs0UWRoVk9GUm1jcHdVa19nTHFmYzVYWUtkOEk?oc=5",
+      "sport": "India",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Ankush Panghal wins India’s third boxing gold at Asian Games",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUFTUXE2Mnk5b2U0QU5ycXdVWjJvNWw0X21VOHd4REMwaW84NHpvN3pTcHdCUk9kakVxQ3ZUSjhGQ2JfMkNlMVF0ckREZnlQWS1kSHFQMHJGd1loR1hnVkxwUnRyb1JQMTMxX2VfbjhVVHZmUm9aZXd0SHU1OThRQ2hJaTRpbTdRdWNMTFN3?oc=5",
+      "sport": "India",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "World Boxing Cup Finals 2026: India Win 6 Bronzes, Poonam In Semis",
+      "source": "Sportscape Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMzR6N1Z6RGU1ZTVwVzllMUM3SHJKTUFkeXRHd2p4c0VmTVBNMXJzUndUcDF0d3ZZUFBWZmRyRll1SFVsUWNaelpDNFplMTV2eHY3UGhmXzdic3NwR293eGZuV0o5UHo1ZS1fVFVycmZHREdOOERpWDdEWUdaMFNtd3pLZnJOaTdtNWtTdVNhNHBjNk1iZmpZ?oc=5",
+      "sport": "India",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "CWG 2026: India’s Jadumani Singh Enters Men’s 55kg Boxing Quarterfinals with 5-0 Win Over Pakistan’s Rehman",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUhxMFpMbmtncXhYOGlfR2hMVXB0M0ZRdFFfS0swLWZnQ2hNb2ZUWS05WEFjRjlzN3hxSTllWS1VMVQ2SDJRMC1jYndTU1hPeW1TNXJWRlZza29wT1JQNlJkM1BrMjdUY0MtUVdpTzZtcVVicnJpRWZBdm83RGd3QzFNc0ZQc0dibXNqWjRrMXRPcEI2OXp2am5nLUJjWGd5Yk0zQ1dpVDNybXlrUklzTEMzQ3AtQWdKNVdWUWV2bExFQ3ZnMVRnUQ?oc=5",
+      "sport": "India",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "TOISA 2026: Meet the nominees for MMA Player of the Year",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb2I0OXdnRDJkal9HUm5PVW5nYzRUNXlrcFRsYktOYnlWWmx0MlBVMlhVdFVtVVBaZFNkeW81SXFZZE9ZLUptNm5hWlc4b1Q0eHIyTW1HZkwwZG1MRDVIcDJIWkwtWEZOczZPQmROY25KWW4zRmFWTWVlck94c2w2RUVyaUJaTmlCN3B2V01zbGZXdDZGa2dST3N6SThKZlU4NnFDR0R6UlVhRGdSQ2pkSERMdWNtbE9wNU82UVBHa1AzRWkxdWN4bWdsMlZuNGPSAc8BQVVfeXFMTm9iNDl3Z0QyZGpfR1JuT1VuZ2M0VDV5a3BUbGJLTmJ5VlpsdDJQVTJYVXRVbVVQWmRTZHlvNUlxWWRPWS1KbTZuYVpXOG9UNHhyMk1tR2ZMMGRtTEQ1SHAySFpMLVhGTnM2T0JkTmNuSlluM0ZhVk1lZXJPeHNsNkVFcmlCWk5pQjdwdldNc2xmV3Q2RmtnUk9zekk4SmZVODZxQ0dEelJVYURnUkNqZEhETHVjbWxPcDVPNlFQR2tQM0VpMXVjeG1nbDJWbjRj?oc=5",
       "sport": "India",
       "date": "2026-11-30"
-    },
-    {
-      "title": "Adani Ahmedabad Marathon 2026: Tirtha Kumar Pun Sets Course Record, Bharti Wins Women's Title",
-      "source": "NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFoyRXFpNUoyeFZhUm8yTi1XWHdWQTdCd3JIeUgyYXFxTld5MzIwR0FoVmxKSVYwM2dUVjZRSlVCX0xmNmhKeDRlRE5oNUJQYVZQMjh1WHZMUDExNTdXNlhtSGlJUHVXeHlsMHJBVXdUZkxUYWtEbGlIZGo3UkFLWkNVTUxCYlA4dVBTeURQZFlCVGx4QnlTNHNxSFdIZkxGS0RQbkJqWmE2SWZjNUVVR0dnV2tOejFkdHloUE11a01lRWN3LU9FZmZvV3JiZw?oc=5",
-      "sport": "India",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "NSDF, SAI Partner with Indian Oil to Strengthen Boxing Ecosystem in India",
-      "source": "www.pib.gov.in",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHNVB3S01QZEVOT2haVzdtZGVEN1NONG5Eclc3eVZXRXF6YU5oT1llLWw4QTBjWVV1ODdvMGFCbkRRSkM1cmdNTDY2NFJuRklmUTJFX19fTUQzT2xjYkgtc1Q5eTJIblp6V0ZfQTc5WE1pdFBxUHB5WkN3?oc=5",
-      "sport": "India",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Neeraj Goyat to fight Akzhol Sulaimanbek before Anthony Pettis boxing match in India",
-      "source": "MMA Sucka",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeTlmbWRNb0FESm53MWFVT2hELVpMVmZpVi1LTUVEREFUcjNlX3FTQ21zamZRVFF4eXZydFd1b25oUW94dk5HUjlBMndQbzgzbTJQa0k0dU5ZZW9FZWZGYTJRTDFWYjJiM3c0YTk4eU80cWoxNFlJS25sbGlRWGxlWUF6TjdQVkh6U2J1TEZlMDdDZ1lHa1JxY1hEbzY2WVJLWDZYQWFESnFqalZ2ZF9JUg?oc=5",
-      "sport": "India",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "World Boxing Cup Finals 2026: Know schedule and where to watch live streaming in India",
-      "source": "Olympics",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkZILWdPOGxpUGZrU0RzMW50LVRSNDIxMU9TdTNYRlFiZGtra1ZKZkprYzdQRzVmcDZnVlJKOEoxNFdsVl90aUpvcUt0V18tQlpWWWpqUDR5S2tmSld6ZmEwR2xTd2NfS0RNbDZaOXhUSXJPRExUdEJGRm5QeWozR0xURFlucDZvd1BRWnBnM2NQVGhzTHZpR2pXZi1DdGZPTmE4RXZn?oc=5",
-      "sport": "India",
-      "date": "2026-11-28"
     }
   ],
-  "headlines_updated": "2026-11-30 15:34"
+  "headlines_updated": "2026-12-01 23:07"
 }
